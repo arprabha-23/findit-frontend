@@ -7,7 +7,7 @@ import {
 import "./App.css";
 
 // Change this one line when we deploy the backend
-const API_URL = "http://localhost:5000";
+const API_URL = "https://findit-backend-mmai.onrender.com";
 
 const CATEGORIES = [
   "Bags", "Electronics", "Books", "ID Cards & Documents",
